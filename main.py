@@ -1,2 +1,3 @@
 import re,glob
-for f in glob.glob('/input/*'):open('/output'+f[6:-2]+'out','w').write(str(sum(map(int,re.findall(r'took=(\d+)ms',open(f).read())))))
+z=re.findall
+for w in glob.glob('/input/*'):open(f'/out{w[3:-2]}out','w').write('%s'%sum(map(int,z(r'took=(\d+)ms',open(w).read()))))
